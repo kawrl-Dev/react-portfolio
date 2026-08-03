@@ -1,0 +1,38 @@
+import { useEffect } from 'react';
+import { Navbar, Nav, Container } from 'react-bootstrap';
+import AOS from 'aos';
+import 'aos/dist/aos.css';
+import 'bootstrap/dist/css/bootstrap.min.css';
+
+function NavigationBar() {
+  useEffect(() => {
+    AOS.init();
+  }, []);
+
+  return (
+    <Navbar expand="lg" style={{ backgroundColor: '#101010' }} variant="dark">
+      <Container>
+        <Navbar.Brand href="#home">
+          <img
+            src="/src/assets/karlpfp.png"
+            alt="Kawrl"
+            className="d-inline-block rounded-circle img-fluid me-2"
+            width={40}
+            height={40}
+          />
+          <span className="text-white">Karl's Portfolio</span>
+        </Navbar.Brand>
+        <Navbar.Toggle aria-controls="navigationBar" />
+        <Navbar.Collapse id="navigationBar">
+          <Nav className="me-auto">
+            <Nav.Link href="#/aboutme">About Me</Nav.Link>
+            <Nav.Link href="#/projects">My Projects</Nav.Link>
+            <Nav.Link href="#/contactme">Contact Me</Nav.Link>
+          </Nav>
+        </Navbar.Collapse>
+      </Container>
+    </Navbar>
+  );
+}
+
+export default NavigationBar;
