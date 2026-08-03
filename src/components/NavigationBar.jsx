@@ -14,7 +14,7 @@ function NavigationBar() {
       <Container>
         <Navbar.Brand href="#home">
           <img
-            src="/src/assets/karlpfp.png"
+            src="/karlpfp.png"
             alt="Kawrl"
             className="d-inline-block rounded-circle img-fluid me-2"
             width={40}
@@ -24,7 +24,7 @@ function NavigationBar() {
         </Navbar.Brand>
         <Navbar.Toggle aria-controls="navigationBar" />
         <Navbar.Collapse id="navigationBar">
-          <Nav className="me-auto">
+          <Nav className="me-auto" navbarScroll>
             <Nav.Link href="#/aboutme">About Me</Nav.Link>
             <Nav.Link href="#/projects">My Projects</Nav.Link>
             <Nav.Link href="#/contactme">Contact Me</Nav.Link>

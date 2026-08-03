@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import NavigationBar from './NavigationBar.jsx'
+import NavigationBar from './components/NavigationBar.jsx'
 
 function App() {
   return (
