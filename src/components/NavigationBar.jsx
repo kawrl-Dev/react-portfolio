@@ -14,7 +14,7 @@ function NavigationBar() {
       <Container>
         <Navbar.Brand href="#home">
           <img
-            src="/karlpfp.png"
+            src="/websiteicon.png"
             alt="Kawrl"
             className="d-inline-block rounded-circle img-fluid me-2"
             width={40}
