@@ -26,7 +26,7 @@ function NavigationBar() {
         <Navbar.Toggle aria-controls="navigationBar" />
         <Navbar.Collapse id="navigationBar">
           <Nav className="me-auto" navbarScroll>
-            <Nav.Link as={Link} to="/about">About Me</Nav.Link>
+            <Nav.Link as={Link} to="/">About Me</Nav.Link>
             <Nav.Link as={Link} to="/projects">My Projects</Nav.Link>
             <Nav.Link as={Link} to="/contactme">Contact Me</Nav.Link>
           </Nav>
