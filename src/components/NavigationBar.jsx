@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { Navbar, Nav, Container } from 'react-bootstrap';
+import { Link } from 'react-router';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
@@ -10,9 +11,9 @@ function NavigationBar() {
   }, []);
 
   return (
-    <Navbar expand="lg" style={{ backgroundColor: '#101010' }} variant="dark">
+    <Navbar expand="lg" style={{ backgroundColor: '#101010' }} variant="dark" data-aos="fade-down">
       <Container>
-        <Navbar.Brand href="#home">
+        <Navbar.Brand as={Link} to="/">
           <img
             src="/websiteicon.png"
             alt="Kawrl"
@@ -25,9 +26,9 @@ function NavigationBar() {
         <Navbar.Toggle aria-controls="navigationBar" />
         <Navbar.Collapse id="navigationBar">
           <Nav className="me-auto" navbarScroll>
-            <Nav.Link href="#/aboutme">About Me</Nav.Link>
-            <Nav.Link href="#/projects">My Projects</Nav.Link>
-            <Nav.Link href="#/contactme">Contact Me</Nav.Link>
+            <Nav.Link as={Link} to="/about">About Me</Nav.Link>
+            <Nav.Link as={Link} to="/projects">My Projects</Nav.Link>
+            <Nav.Link as={Link} to="/contactme">Contact Me</Nav.Link>
           </Nav>
         </Navbar.Collapse>
       </Container>
