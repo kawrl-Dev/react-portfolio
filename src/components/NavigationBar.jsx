@@ -12,7 +12,7 @@ function NavigationBar() {
 
   return (
     <Navbar expand="lg" style={{ backgroundColor: '#101010' }} variant="dark" data-aos="fade-down">
-      <Container>
+      <Container fluid>
         <Navbar.Brand as={Link} to="/">
           <img
             src="/websiteicon.png"
@@ -30,7 +30,7 @@ function NavigationBar() {
             <Nav.Link as={Link} to="/projects">My Projects</Nav.Link>
             <Nav.Link as={Link} to="/contactme">Contact Me</Nav.Link>
           </Nav>
-        </Navbar.Collapse>
+        </Navbar.Collapse>  
       </Container>
     </Navbar>
   );
