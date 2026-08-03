@@ -8,3 +8,5 @@ function ContactMe() {
         </div>
     )
 }
+
+export default Contactme
