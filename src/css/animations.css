@@ -1,0 +1,34 @@
+/* 1. Target the link explicitly to override React-Bootstrap defaults */
+.navbar-nav .nav-link.custom-underline {
+  position: relative;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.75); /* Default clean off-white */
+  transition: color 0.3s ease, transform 0.3s ease;
+  padding-bottom: 6px; /* Creates spacing so the line doesn't cut through letters */
+  display: inline-block; /* Allows the transform property to work */
+}
+
+/* 2. Style both the hover state and your React active route state */
+.navbar-nav .nav-link.custom-underline:hover,
+.navbar-nav .nav-link.custom-underline.active-page {
+  color: rgb(130, 255, 255) !important; /* Forces your aqua color */
+  transform: translate(-2px, -2px);
+}
+
+/* 3. Build the hidden underline bar */
+.navbar-nav .nav-link.custom-underline::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: rgb(130, 255, 255);
+  transition: width 0.25s ease-in-out;
+}
+
+/* 4. Expand the bar to 100% on hover and active pages */
+.navbar-nav .nav-link.custom-underline:hover::after,
+.navbar-nav .nav-link.custom-underline.active-page::after {
+  width: 100%;
+}

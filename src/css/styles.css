@@ -1,0 +1,65 @@
+@import url(https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap);
+
+@font-face {
+    font-family: "Syndra";
+    src: url(../assets/fonts/Syndra-SemiBold.otf);
+}
+
+.inter-font{
+  font-family: 'Inter', sans-serif;  
+  font-optical-sizing: auto;
+  font-weight: 250;
+  font-style: normal; 
+}
+
+.myBrand{
+    font-family: "Syndra";
+}
+
+/* About Me Section */
+.aboutMe_CONTENTS{
+    text-align: center;
+}
+
+.nameDisplay{
+    font-weight: 300;
+    font-size: clamp(2rem, 9.5vw, 6rem);
+}
+
+.description{
+    font-weight: 150;
+    font-size: clamp(1rem, 4vw, 2.2rem);
+}
+
+.aboutMeSection{
+    margin-top: 5vh;
+    padding-bottom: 3rem;
+}
+
+.QuestionsAndAnswers{
+    margin-top: 8vh;
+}
+
+/* Projects Section */
+.projectSection{
+    transition: background-color 0.6s ease;
+    min-height: 75vh;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.projectsHeading{
+    font-size: clamp(2rem, 8vw, 4.5rem);
+    font-weight: 800;
+}
+
+/* Contact Me Section */
+.contactSection{
+    min-height: 75vh;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+.contactmeHeading{
+    font-size: clamp(2rem, 8vw, 4.5rem);   /* was: 8vw flat */
+    font-weight: 400;
+}
