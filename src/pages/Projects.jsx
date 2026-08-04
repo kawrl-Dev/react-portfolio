@@ -3,12 +3,16 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Container, Row, Col, Card, Button, Modal } from 'react-bootstrap';
 import { useTheme, getContrastingColor } from '../context/ThemeContext.jsx';
 
+import discordBotImg from '../assets/project-thumbnails/discord bot.png';
+import hrsImg from '../assets/project-thumbnails/HRS.png';
+import tibokImg from '../assets/project-thumbnails/tibok.png';
+
 const projectsData = [
   {
     id: 1,
     title: 'Personal Discord Bot',
     shortDesc: 'A Personal Productivity Discord Bot',
-    imgSrc: '/src/assets/project-thumbnails/discord bot.png',
+    imgSrc: discordBotImg,
     titleColor: 'rgb(255, 99, 71)',
     fullDesc:
       'A Java/Kotlin Discord bot (built on JDA) delivering a full slash-command productivity suite — task lists, prioritized tasks with deadlines, full-text search, and batch completion — backed by MySQL/HikariCP and a modular, interface-driven handler architecture for modals, dropdowns, and buttons.',
@@ -19,7 +23,7 @@ const projectsData = [
     title: 'A Reservation System',
     modalTitle: 'Hotel Reservation Management System',
     shortDesc: 'OOProg Final Project',
-    imgSrc: '/src/assets/project-thumbnails/HRS.png',
+    imgSrc: hrsImg,
     titleColor: 'rgb(255, 193, 7)',
     fullDesc:
       'A Java console application demonstrating OOP design through an inheritance-based Hotel Reservation Management System, where clients can book and cancel reservations and staff manage check-ins, transactions, and approvals under role-based access control, all backed by custom file persistence and input validation.',
@@ -29,7 +33,7 @@ const projectsData = [
     id: 3,
     title: 'TIBOK',
     shortDesc: 'An animation with an OPM-inspired soundtrack',
-    imgSrc: '/src/assets/project-thumbnails/tibok.png',
+    imgSrc: tibokImg,
     titleColor: 'rgb(102, 204, 153)',
     fullDesc:
       'An animation test synchronizing music to animation— visualizing the beats, rhythms, and melody throughout the storytelling.',
